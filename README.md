@@ -1,5 +1,5 @@
 
-# TP Spring DI — Sélection dynamique des implémentations (OCP)
+# TP Spring IoC — Sélection dynamique des implémentations (POC)
 
 ## Objectif
 
@@ -41,7 +41,7 @@ Test 4 — Profil api
 
 <img width="448" height="246" alt="1 4" src="https://github.com/user-attachments/assets/60f91315-41c6-4719-95d3-c6565b8978c4" />
 
-Mode 2 — Sélection par propriété externe
+# Mode 2 — Sélection par propriété externe
 
 Le DAO est choisi via le fichier :
 
@@ -75,7 +75,7 @@ dao.target=daoApi
 
 <img width="456" height="245" alt="2 4" src="https://github.com/user-attachments/assets/d23a3e4e-7bfa-401f-bdf8-42f2239891b1" />
 
-Mode 3 — Sélection par alias Spring
+# Mode 3 — Sélection par alias Spring
 
 La sélection est faite dans :
 
